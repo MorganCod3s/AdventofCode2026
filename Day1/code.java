@@ -40,13 +40,6 @@ public class code{
 
 
 
-
-
-
-
-
-
-
     public static ArrayList<String> getFileData(String fileName) {
         ArrayList<String> fileData = new ArrayList<String>();
         try {
