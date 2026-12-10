@@ -1,3 +1,4 @@
+package Day2;
 public class main{
     public static int calculateDistance(String str, String start, String end){
         int startInd = str.indexOf(start);
