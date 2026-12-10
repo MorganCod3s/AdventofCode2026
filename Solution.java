@@ -15,21 +15,20 @@ public class Solution {
     }
 
     public static int getWage(String data) {
-         int indElfPay = 0;
-        int totalElfPay = 0;
-          for (int i = 0; i < data.length(); i++){
-           indElfPay = 0;
+         int totalElfPay = 0;
              for (int j = 0; j < data.length(); j++){
                 if (j == 0 || j == 1 || j == 10 || j == 11){
-                    indElfPay += (2 * Character.getNumericValue(data.charAt(j))) + 40;
+                    if ((Character.getNumericValue(data.charAt(j))) == 0){
+                        totalElfPay += 0; 
+                    } else {
+                        totalElfPay += (2 * Character.getNumericValue(data.charAt(j))) + 40;
+                    }
                 } else {
-                    indElfPay += 20; 
+                    totalElfPay += 20; 
                 }
-                totalElfPay += indElfPay;
-        }
         }
        System.out.println(totalElfPay);
-	  return 1;
+	  return totalElfPay;
     }
 
     public static ArrayList<String> getFileData(String fileName) {
