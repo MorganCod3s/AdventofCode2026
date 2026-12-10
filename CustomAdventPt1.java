@@ -3,7 +3,7 @@ import java.io.FileNotFoundException;
 import java.util.ArrayList;
 import java.util.Scanner;
 
-public class Solution {
+public class CustomAdventPt1 {
     public static void main(String[] args) {
         ArrayList<String> fileData = getFileData("data");
         int answer = 0;
@@ -27,7 +27,7 @@ public class Solution {
                     totalElfPay += 20; 
                 }
         }
-       System.out.println(totalElfPay);
+       //System.out.println(totalElfPay);
 	  return totalElfPay;
     }
 
