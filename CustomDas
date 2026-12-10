@@ -1,0 +1,45 @@
+
+import java.io.File;
+import java.io.FileNotFoundException;
+import java.util.ArrayList;
+import java.util.Scanner;
+
+public class CustomAdvent {
+    public static void main(String[] args) {
+        
+        int indElfPay = 0;
+        int totalElfPay = 0;
+        ArrayList<String> lines = getFileData("src/data");
+        System.out.println(lines);
+        for (int i = 0; i < lines.size(); i++){
+           String str = lines.get(i);
+           indElfPay = 0;
+             for (int j = 0; i < str.length(); i++){
+                if (j == 0 || j == 1 || j == 10 || j == 11){
+                    indElfPay += (2 * str.charAt(j)) + 40;
+                } else {
+                    indElfPay += 20; 
+                }
+                totalElfPay += indElfPay;
+        }
+         System.out.println(indElfPay);
+        }
+       
+    }
+    public static ArrayList<String> getFileData(String fileName) {
+        ArrayList<String> fileData = new ArrayList<String>();
+        try {
+            File f = new File(fileName);
+            Scanner s = new Scanner(f);
+            while (s.hasNextLine()) {
+                String line = s.nextLine();
+                if (!line.equals(""))
+                    fileData.add(line);
+            }
+            return fileData;
+        }
+        catch (FileNotFoundException e) {
+            return fileData;
+        }
+    }
+}
