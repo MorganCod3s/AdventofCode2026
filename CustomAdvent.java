@@ -16,8 +16,11 @@ public class CustomAdvent {
            indElfPay = 0;
              for (int j = 0; j < str.length(); j++){
                 if (j == 0 || j == 1 || j == 10 || j == 11){
-                    if()
-                    indElfPay += (2 * Character.getNumericValue(str.charAt(j))) + 40;
+                    if ((Character.getNumericValue(str.charAt(j))) == 0){
+                        indElfPay += (2 * Character.getNumericValue(str.charAt(j))) + 40;
+                    } else {
+                        indElfPay += 0;
+                    }
                 } else {
                     indElfPay += 20; 
                 }
